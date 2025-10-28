@@ -1,0 +1,941 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F48E7E3289C6EEE005A89C3 /* NSSchoolApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7E2289C6EEE005A89C3 /* NSSchoolApiManager.swift */; };
+		0F48E7E9289C705C005A89C3 /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7E7289C705C005A89C3 /* AppManager.swift */; };
+		0F48E7EA289C705C005A89C3 /* Reachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7E8289C705C005A89C3 /* Reachability.swift */; };
+		0F48E7EE289C715A005A89C3 /* NSSchoolDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7EC289C715A005A89C3 /* NSSchoolDetailViewModel.swift */; };
+		0F48E7EF289C715A005A89C3 /* NSSchoolListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7ED289C715A005A89C3 /* NSSchoolListViewModel.swift */; };
+		0F48E81B289C8C51005A89C3 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 0F48E7F1289C8C51005A89C3 /* LICENSE */; };
+		0F48E81C289C8C51005A89C3 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 0F48E7F2289C8C51005A89C3 /* README.md */; };
+		0F48E81D289C8C51005A89C3 /* NVActivityIndicatorAnimationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7F5289C8C51005A89C3 /* NVActivityIndicatorAnimationDelegate.swift */; };
+		0F48E81E289C8C51005A89C3 /* NVActivityIndicatorShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7F6289C8C51005A89C3 /* NVActivityIndicatorShape.swift */; };
+		0F48E81F289C8C51005A89C3 /* NVActivityIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7F7289C8C51005A89C3 /* NVActivityIndicatorView.swift */; };
+		0F48E820289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7F9289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotate.swift */; };
+		0F48E821289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridPulse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FA289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridPulse.swift */; };
+		0F48E822289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FB289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotate.swift */; };
+		0F48E823289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotateMultiple.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FC289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotateMultiple.swift */; };
+		0F48E824289C8C51005A89C3 /* NVActivityIndicatorAnimationBallTrianglePath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FD289C8C51005A89C3 /* NVActivityIndicatorAnimationBallTrianglePath.swift */; };
+		0F48E825289C8C51005A89C3 /* NVActivityIndicatorAnimationBallDoubleBounce.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FE289C8C51005A89C3 /* NVActivityIndicatorAnimationBallDoubleBounce.swift */; };
+		0F48E826289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E7FF289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOut.swift */; };
+		0F48E827289C8C51005A89C3 /* NVActivityIndicatorAnimationLineSpinFadeLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E800289C8C51005A89C3 /* NVActivityIndicatorAnimationLineSpinFadeLoader.swift */; };
+		0F48E828289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZagDeflect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E801289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZagDeflect.swift */; };
+		0F48E829289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E802289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScale.swift */; };
+		0F48E82A289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E803289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZag.swift */; };
+		0F48E82B289C8C51005A89C3 /* NVActivityIndicatorAnimationBallBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E804289C8C51005A89C3 /* NVActivityIndicatorAnimationBallBeat.swift */; };
+		0F48E82C289C8C51005A89C3 /* NVActivityIndicatorAnimationSemiCircleSpin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E805289C8C51005A89C3 /* NVActivityIndicatorAnimationSemiCircleSpin.swift */; };
+		0F48E82D289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRipple.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E806289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRipple.swift */; };
+		0F48E82E289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotatePulse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E807289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotatePulse.swift */; };
+		0F48E82F289C8C51005A89C3 /* NVActivityIndicatorAnimationSquareSpin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E808289C8C51005A89C3 /* NVActivityIndicatorAnimationSquareSpin.swift */; };
+		0F48E830289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotateChase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E809289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotateChase.swift */; };
+		0F48E831289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80A289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulse.swift */; };
+		0F48E832289C8C51005A89C3 /* NVActivityIndicatorAnimationBlank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80B289C8C51005A89C3 /* NVActivityIndicatorAnimationBlank.swift */; };
+		0F48E833289C8C51005A89C3 /* NVActivityIndicatorAnimationCircleStrokeSpin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80C289C8C51005A89C3 /* NVActivityIndicatorAnimationCircleStrokeSpin.swift */; };
+		0F48E834289C8C51005A89C3 /* NVActivityIndicatorAnimationAudioEqualizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80D289C8C51005A89C3 /* NVActivityIndicatorAnimationAudioEqualizer.swift */; };
+		0F48E835289C8C51005A89C3 /* NVActivityIndicatorAnimationTriangleSkewSpin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80E289C8C51005A89C3 /* NVActivityIndicatorAnimationTriangleSkewSpin.swift */; };
+		0F48E836289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E80F289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridBeat.swift */; };
+		0F48E837289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleMultiple.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E810289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleMultiple.swift */; };
+		0F48E838289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E811289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScale.swift */; };
+		0F48E839289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRippleMultiple.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E812289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRippleMultiple.swift */; };
+		0F48E83A289C8C51005A89C3 /* NVActivityIndicatorAnimationPacman.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E813289C8C51005A89C3 /* NVActivityIndicatorAnimationPacman.swift */; };
+		0F48E83B289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E814289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseSync.swift */; };
+		0F48E83C289C8C51005A89C3 /* NVActivityIndicatorAnimationCubeTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E815289C8C51005A89C3 /* NVActivityIndicatorAnimationCubeTransition.swift */; };
+		0F48E83D289C8C51005A89C3 /* NVActivityIndicatorAnimationBallSpinFadeLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E816289C8C51005A89C3 /* NVActivityIndicatorAnimationBallSpinFadeLoader.swift */; };
+		0F48E83E289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScaleParty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E817289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScaleParty.swift */; };
+		0F48E83F289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOutRapid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E818289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOutRapid.swift */; };
+		0F48E840289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseRise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E819289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseRise.swift */; };
+		0F48E841289C8C51005A89C3 /* NVActivityIndicatorAnimationOrbit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F48E81A289C8C51005A89C3 /* NVActivityIndicatorAnimationOrbit.swift */; };
+		D4E10A05226604E3002E78FC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A04226604E3002E78FC /* AppDelegate.swift */; };
+		D4E10A0A226604E3002E78FC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D4E10A08226604E3002E78FC /* Main.storyboard */; };
+		D4E10A0F226604E5002E78FC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4E10A0E226604E5002E78FC /* Assets.xcassets */; };
+		D4E10A12226604E5002E78FC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D4E10A10226604E5002E78FC /* LaunchScreen.storyboard */; };
+		D4E10A1D226604E5002E78FC /* NYCSchoolsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A1C226604E5002E78FC /* NYCSchoolsTests.swift */; };
+		D4E10A28226604E5002E78FC /* NYCSchoolsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A27226604E5002E78FC /* NYCSchoolsUITests.swift */; };
+		D4E10A3622660779002E78FC /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A3522660778002E78FC /* Constant.swift */; };
+		D4E10A3D22660782002E78FC /* NSBaseAPIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A3922660782002E78FC /* NSBaseAPIManager.swift */; };
+		D4E10A422266078F002E78FC /* NSListModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A402266078F002E78FC /* NSListModel.swift */; };
+		D4E10A50226607C4002E78FC /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A48226607C4002E78FC /* Extension.swift */; };
+		D4E10A52226607C4002E78FC /* CustomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A4A226607C4002E78FC /* CustomView.swift */; };
+		D4E10A55226607C4002E78FC /* LPProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A4D226607C4002E78FC /* LPProgressView.swift */; };
+		D4E10A5822660804002E78FC /* NSHighSchoolListVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A5722660804002E78FC /* NSHighSchoolListVC.swift */; };
+		D4E10A5C22660CEB002E78FC /* NSListTvCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A5A22660CEB002E78FC /* NSListTvCell.swift */; };
+		D4E10A5D22660CEB002E78FC /* NSListTvCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = D4E10A5B22660CEB002E78FC /* NSListTvCell.xib */; };
+		D4E10A62226624A5002E78FC /* NSSchoolDetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A61226624A5002E78FC /* NSSchoolDetailsVC.swift */; };
+		D4E10A64226625B7002E78FC /* NSSchoolDetailsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E10A63226625B7002E78FC /* NSSchoolDetailsModel.swift */; };
+		F4281A2C22679C73008424AD /* NSHighSchoolListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4281A2B22679C73008424AD /* NSHighSchoolListTests.swift */; };
+		F4281A2E22679EAB008424AD /* NSListTvCellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4281A2D22679EAB008424AD /* NSListTvCellTests.swift */; };
+		F4281A3022679F66008424AD /* NSSchoolDetailsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4281A2F22679F66008424AD /* NSSchoolDetailsTests.swift */; };
+		F45A7F842267AAD6001EEBE9 /* NYCSchoolsTestsJson.json in Resources */ = {isa = PBXBuildFile; fileRef = F45A7F832267AAD6001EEBE9 /* NYCSchoolsTestsJson.json */; };
+		F45A7F862267AC04001EEBE9 /* NYCDetailsTestsJson.json in Resources */ = {isa = PBXBuildFile; fileRef = F45A7F852267AC04001EEBE9 /* NYCDetailsTestsJson.json */; };
+		F45A7F882267AE57001EEBE9 /* NSAppDelegateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45A7F872267AE57001EEBE9 /* NSAppDelegateTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D4E10A19226604E5002E78FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4E109F9226604E3002E78FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4E10A00226604E3002E78FC;
+			remoteInfo = NYCSchools;
+		};
+		D4E10A24226604E5002E78FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4E109F9226604E3002E78FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4E10A00226604E3002E78FC;
+			remoteInfo = NYCSchools;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0F48E7E2289C6EEE005A89C3 /* NSSchoolApiManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSSchoolApiManager.swift; sourceTree = "<group>"; };
+		0F48E7E7289C705C005A89C3 /* AppManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppManager.swift; sourceTree = "<group>"; };
+		0F48E7E8289C705C005A89C3 /* Reachability.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Reachability.swift; sourceTree = "<group>"; };
+		0F48E7EC289C715A005A89C3 /* NSSchoolDetailViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSSchoolDetailViewModel.swift; sourceTree = "<group>"; };
+		0F48E7ED289C715A005A89C3 /* NSSchoolListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSSchoolListViewModel.swift; sourceTree = "<group>"; };
+		0F48E7F1289C8C51005A89C3 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		0F48E7F2289C8C51005A89C3 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		0F48E7F5289C8C51005A89C3 /* NVActivityIndicatorAnimationDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationDelegate.swift; sourceTree = "<group>"; };
+		0F48E7F6289C8C51005A89C3 /* NVActivityIndicatorShape.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorShape.swift; sourceTree = "<group>"; };
+		0F48E7F7289C8C51005A89C3 /* NVActivityIndicatorView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorView.swift; sourceTree = "<group>"; };
+		0F48E7F9289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallRotate.swift; sourceTree = "<group>"; };
+		0F48E7FA289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridPulse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallGridPulse.swift; sourceTree = "<group>"; };
+		0F48E7FB289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallClipRotate.swift; sourceTree = "<group>"; };
+		0F48E7FC289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotateMultiple.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallClipRotateMultiple.swift; sourceTree = "<group>"; };
+		0F48E7FD289C8C51005A89C3 /* NVActivityIndicatorAnimationBallTrianglePath.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallTrianglePath.swift; sourceTree = "<group>"; };
+		0F48E7FE289C8C51005A89C3 /* NVActivityIndicatorAnimationBallDoubleBounce.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallDoubleBounce.swift; sourceTree = "<group>"; };
+		0F48E7FF289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOut.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationLineScalePulseOut.swift; sourceTree = "<group>"; };
+		0F48E800289C8C51005A89C3 /* NVActivityIndicatorAnimationLineSpinFadeLoader.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationLineSpinFadeLoader.swift; sourceTree = "<group>"; };
+		0F48E801289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZagDeflect.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallZigZagDeflect.swift; sourceTree = "<group>"; };
+		0F48E802289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScale.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallScale.swift; sourceTree = "<group>"; };
+		0F48E803289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZag.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallZigZag.swift; sourceTree = "<group>"; };
+		0F48E804289C8C51005A89C3 /* NVActivityIndicatorAnimationBallBeat.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallBeat.swift; sourceTree = "<group>"; };
+		0F48E805289C8C51005A89C3 /* NVActivityIndicatorAnimationSemiCircleSpin.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationSemiCircleSpin.swift; sourceTree = "<group>"; };
+		0F48E806289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRipple.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallScaleRipple.swift; sourceTree = "<group>"; };
+		0F48E807289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotatePulse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallClipRotatePulse.swift; sourceTree = "<group>"; };
+		0F48E808289C8C51005A89C3 /* NVActivityIndicatorAnimationSquareSpin.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationSquareSpin.swift; sourceTree = "<group>"; };
+		0F48E809289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotateChase.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallRotateChase.swift; sourceTree = "<group>"; };
+		0F48E80A289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallPulse.swift; sourceTree = "<group>"; };
+		0F48E80B289C8C51005A89C3 /* NVActivityIndicatorAnimationBlank.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBlank.swift; sourceTree = "<group>"; };
+		0F48E80C289C8C51005A89C3 /* NVActivityIndicatorAnimationCircleStrokeSpin.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationCircleStrokeSpin.swift; sourceTree = "<group>"; };
+		0F48E80D289C8C51005A89C3 /* NVActivityIndicatorAnimationAudioEqualizer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationAudioEqualizer.swift; sourceTree = "<group>"; };
+		0F48E80E289C8C51005A89C3 /* NVActivityIndicatorAnimationTriangleSkewSpin.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationTriangleSkewSpin.swift; sourceTree = "<group>"; };
+		0F48E80F289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridBeat.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallGridBeat.swift; sourceTree = "<group>"; };
+		0F48E810289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleMultiple.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallScaleMultiple.swift; sourceTree = "<group>"; };
+		0F48E811289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScale.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationLineScale.swift; sourceTree = "<group>"; };
+		0F48E812289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRippleMultiple.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallScaleRippleMultiple.swift; sourceTree = "<group>"; };
+		0F48E813289C8C51005A89C3 /* NVActivityIndicatorAnimationPacman.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationPacman.swift; sourceTree = "<group>"; };
+		0F48E814289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseSync.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallPulseSync.swift; sourceTree = "<group>"; };
+		0F48E815289C8C51005A89C3 /* NVActivityIndicatorAnimationCubeTransition.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationCubeTransition.swift; sourceTree = "<group>"; };
+		0F48E816289C8C51005A89C3 /* NVActivityIndicatorAnimationBallSpinFadeLoader.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallSpinFadeLoader.swift; sourceTree = "<group>"; };
+		0F48E817289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScaleParty.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationLineScaleParty.swift; sourceTree = "<group>"; };
+		0F48E818289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOutRapid.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationLineScalePulseOutRapid.swift; sourceTree = "<group>"; };
+		0F48E819289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseRise.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationBallPulseRise.swift; sourceTree = "<group>"; };
+		0F48E81A289C8C51005A89C3 /* NVActivityIndicatorAnimationOrbit.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NVActivityIndicatorAnimationOrbit.swift; sourceTree = "<group>"; };
+		D4E10A01226604E3002E78FC /* NYCSchools.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NYCSchools.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4E10A04226604E3002E78FC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D4E10A09226604E3002E78FC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D4E10A0E226604E5002E78FC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D4E10A11226604E5002E78FC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D4E10A13226604E5002E78FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4E10A18226604E5002E78FC /* NYCSchoolsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NYCSchoolsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4E10A1C226604E5002E78FC /* NYCSchoolsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NYCSchoolsTests.swift; sourceTree = "<group>"; };
+		D4E10A1E226604E5002E78FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4E10A23226604E5002E78FC /* NYCSchoolsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NYCSchoolsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4E10A27226604E5002E78FC /* NYCSchoolsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NYCSchoolsUITests.swift; sourceTree = "<group>"; };
+		D4E10A29226604E5002E78FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4E10A3522660778002E78FC /* Constant.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		D4E10A3922660782002E78FC /* NSBaseAPIManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSBaseAPIManager.swift; sourceTree = "<group>"; };
+		D4E10A402266078F002E78FC /* NSListModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSListModel.swift; sourceTree = "<group>"; };
+		D4E10A48226607C4002E78FC /* Extension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Extension.swift; sourceTree = "<group>"; };
+		D4E10A4A226607C4002E78FC /* CustomView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomView.swift; sourceTree = "<group>"; };
+		D4E10A4D226607C4002E78FC /* LPProgressView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LPProgressView.swift; sourceTree = "<group>"; };
+		D4E10A5722660804002E78FC /* NSHighSchoolListVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSHighSchoolListVC.swift; sourceTree = "<group>"; };
+		D4E10A5A22660CEB002E78FC /* NSListTvCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSListTvCell.swift; sourceTree = "<group>"; };
+		D4E10A5B22660CEB002E78FC /* NSListTvCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NSListTvCell.xib; sourceTree = "<group>"; };
+		D4E10A61226624A5002E78FC /* NSSchoolDetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSSchoolDetailsVC.swift; sourceTree = "<group>"; };
+		D4E10A63226625B7002E78FC /* NSSchoolDetailsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSSchoolDetailsModel.swift; sourceTree = "<group>"; };
+		F4281A2B22679C73008424AD /* NSHighSchoolListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSHighSchoolListTests.swift; sourceTree = "<group>"; };
+		F4281A2D22679EAB008424AD /* NSListTvCellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSListTvCellTests.swift; sourceTree = "<group>"; };
+		F4281A2F22679F66008424AD /* NSSchoolDetailsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSSchoolDetailsTests.swift; sourceTree = "<group>"; };
+		F45A7F832267AAD6001EEBE9 /* NYCSchoolsTestsJson.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = NYCSchoolsTestsJson.json; sourceTree = "<group>"; };
+		F45A7F852267AC04001EEBE9 /* NYCDetailsTestsJson.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = NYCDetailsTestsJson.json; sourceTree = "<group>"; };
+		F45A7F872267AE57001EEBE9 /* NSAppDelegateTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NSAppDelegateTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D4E109FE226604E3002E78FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A15226604E5002E78FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A20226604E5002E78FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F48E7E6289C705C005A89C3 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7E7289C705C005A89C3 /* AppManager.swift */,
+				0F48E7E8289C705C005A89C3 /* Reachability.swift */,
+			);
+			path = Reachability;
+			sourceTree = "<group>";
+		};
+		0F48E7EB289C715A005A89C3 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7ED289C715A005A89C3 /* NSSchoolListViewModel.swift */,
+				0F48E7EC289C715A005A89C3 /* NSSchoolDetailViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		0F48E7F0289C8C51005A89C3 /* NVActivityIndicatorView */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7F1289C8C51005A89C3 /* LICENSE */,
+				0F48E7F2289C8C51005A89C3 /* README.md */,
+				0F48E7F3289C8C51005A89C3 /* Sources */,
+			);
+			path = NVActivityIndicatorView;
+			sourceTree = "<group>";
+		};
+		0F48E7F3289C8C51005A89C3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7F4289C8C51005A89C3 /* Base */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		0F48E7F4289C8C51005A89C3 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7F5289C8C51005A89C3 /* NVActivityIndicatorAnimationDelegate.swift */,
+				0F48E7F6289C8C51005A89C3 /* NVActivityIndicatorShape.swift */,
+				0F48E7F7289C8C51005A89C3 /* NVActivityIndicatorView.swift */,
+				0F48E7F8289C8C51005A89C3 /* Animations */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		0F48E7F8289C8C51005A89C3 /* Animations */ = {
+			isa = PBXGroup;
+			children = (
+				0F48E7F9289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotate.swift */,
+				0F48E7FA289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridPulse.swift */,
+				0F48E7FB289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotate.swift */,
+				0F48E7FC289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotateMultiple.swift */,
+				0F48E7FD289C8C51005A89C3 /* NVActivityIndicatorAnimationBallTrianglePath.swift */,
+				0F48E7FE289C8C51005A89C3 /* NVActivityIndicatorAnimationBallDoubleBounce.swift */,
+				0F48E7FF289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOut.swift */,
+				0F48E800289C8C51005A89C3 /* NVActivityIndicatorAnimationLineSpinFadeLoader.swift */,
+				0F48E801289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZagDeflect.swift */,
+				0F48E802289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScale.swift */,
+				0F48E803289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZag.swift */,
+				0F48E804289C8C51005A89C3 /* NVActivityIndicatorAnimationBallBeat.swift */,
+				0F48E805289C8C51005A89C3 /* NVActivityIndicatorAnimationSemiCircleSpin.swift */,
+				0F48E806289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRipple.swift */,
+				0F48E807289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotatePulse.swift */,
+				0F48E808289C8C51005A89C3 /* NVActivityIndicatorAnimationSquareSpin.swift */,
+				0F48E809289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotateChase.swift */,
+				0F48E80A289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulse.swift */,
+				0F48E80B289C8C51005A89C3 /* NVActivityIndicatorAnimationBlank.swift */,
+				0F48E80C289C8C51005A89C3 /* NVActivityIndicatorAnimationCircleStrokeSpin.swift */,
+				0F48E80D289C8C51005A89C3 /* NVActivityIndicatorAnimationAudioEqualizer.swift */,
+				0F48E80E289C8C51005A89C3 /* NVActivityIndicatorAnimationTriangleSkewSpin.swift */,
+				0F48E80F289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridBeat.swift */,
+				0F48E810289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleMultiple.swift */,
+				0F48E811289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScale.swift */,
+				0F48E812289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRippleMultiple.swift */,
+				0F48E813289C8C51005A89C3 /* NVActivityIndicatorAnimationPacman.swift */,
+				0F48E814289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseSync.swift */,
+				0F48E815289C8C51005A89C3 /* NVActivityIndicatorAnimationCubeTransition.swift */,
+				0F48E816289C8C51005A89C3 /* NVActivityIndicatorAnimationBallSpinFadeLoader.swift */,
+				0F48E817289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScaleParty.swift */,
+				0F48E818289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOutRapid.swift */,
+				0F48E819289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseRise.swift */,
+				0F48E81A289C8C51005A89C3 /* NVActivityIndicatorAnimationOrbit.swift */,
+			);
+			path = Animations;
+			sourceTree = "<group>";
+		};
+		D4E109F8226604E3002E78FC = {
+			isa = PBXGroup;
+			children = (
+				D4E10A03226604E3002E78FC /* NYCSchools */,
+				D4E10A1B226604E5002E78FC /* NYCSchoolsTests */,
+				D4E10A26226604E5002E78FC /* NYCSchoolsUITests */,
+				D4E10A02226604E3002E78FC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D4E10A02226604E3002E78FC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A01226604E3002E78FC /* NYCSchools.app */,
+				D4E10A18226604E5002E78FC /* NYCSchoolsTests.xctest */,
+				D4E10A23226604E5002E78FC /* NYCSchoolsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D4E10A03226604E3002E78FC /* NYCSchools */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A04226604E3002E78FC /* AppDelegate.swift */,
+				0F48E7F0289C8C51005A89C3 /* NVActivityIndicatorView */,
+				0F48E7E6289C705C005A89C3 /* Reachability */,
+				D4E10A56226607CF002E78FC /* Extension */,
+				D4E10A45226607B6002E78FC /* Constant */,
+				D4E10A442266079F002E78FC /* APIManagers */,
+				0F48E7EB289C715A005A89C3 /* ViewModel */,
+				D4E10A4322660793002E78FC /* Model */,
+				D4E10A5E22660CEF002E78FC /* CustomCell */,
+				D4E10A5922660817002E78FC /* ViewController */,
+				D4E10A08226604E3002E78FC /* Main.storyboard */,
+				D4E10A0E226604E5002E78FC /* Assets.xcassets */,
+				D4E10A10226604E5002E78FC /* LaunchScreen.storyboard */,
+				D4E10A13226604E5002E78FC /* Info.plist */,
+			);
+			path = NYCSchools;
+			sourceTree = "<group>";
+		};
+		D4E10A1B226604E5002E78FC /* NYCSchoolsTests */ = {
+			isa = PBXGroup;
+			children = (
+				F45A7F822267AAB2001EEBE9 /* MockJson */,
+				D4E10A1C226604E5002E78FC /* NYCSchoolsTests.swift */,
+				F4281A2B22679C73008424AD /* NSHighSchoolListTests.swift */,
+				F4281A2D22679EAB008424AD /* NSListTvCellTests.swift */,
+				F4281A2F22679F66008424AD /* NSSchoolDetailsTests.swift */,
+				F45A7F872267AE57001EEBE9 /* NSAppDelegateTests.swift */,
+				D4E10A1E226604E5002E78FC /* Info.plist */,
+			);
+			path = NYCSchoolsTests;
+			sourceTree = "<group>";
+		};
+		D4E10A26226604E5002E78FC /* NYCSchoolsUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A27226604E5002E78FC /* NYCSchoolsUITests.swift */,
+				D4E10A29226604E5002E78FC /* Info.plist */,
+			);
+			path = NYCSchoolsUITests;
+			sourceTree = "<group>";
+		};
+		D4E10A4322660793002E78FC /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A402266078F002E78FC /* NSListModel.swift */,
+				D4E10A63226625B7002E78FC /* NSSchoolDetailsModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D4E10A442266079F002E78FC /* APIManagers */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A3922660782002E78FC /* NSBaseAPIManager.swift */,
+				0F48E7E2289C6EEE005A89C3 /* NSSchoolApiManager.swift */,
+			);
+			path = APIManagers;
+			sourceTree = "<group>";
+		};
+		D4E10A45226607B6002E78FC /* Constant */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A3522660778002E78FC /* Constant.swift */,
+			);
+			path = Constant;
+			sourceTree = "<group>";
+		};
+		D4E10A56226607CF002E78FC /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A4A226607C4002E78FC /* CustomView.swift */,
+				D4E10A48226607C4002E78FC /* Extension.swift */,
+				D4E10A4D226607C4002E78FC /* LPProgressView.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		D4E10A5922660817002E78FC /* ViewController */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A5722660804002E78FC /* NSHighSchoolListVC.swift */,
+				D4E10A61226624A5002E78FC /* NSSchoolDetailsVC.swift */,
+			);
+			path = ViewController;
+			sourceTree = "<group>";
+		};
+		D4E10A5E22660CEF002E78FC /* CustomCell */ = {
+			isa = PBXGroup;
+			children = (
+				D4E10A5A22660CEB002E78FC /* NSListTvCell.swift */,
+				D4E10A5B22660CEB002E78FC /* NSListTvCell.xib */,
+			);
+			path = CustomCell;
+			sourceTree = "<group>";
+		};
+		F45A7F822267AAB2001EEBE9 /* MockJson */ = {
+			isa = PBXGroup;
+			children = (
+				F45A7F832267AAD6001EEBE9 /* NYCSchoolsTestsJson.json */,
+				F45A7F852267AC04001EEBE9 /* NYCDetailsTestsJson.json */,
+			);
+			path = MockJson;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D4E10A00226604E3002E78FC /* NYCSchools */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4E10A2C226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchools" */;
+			buildPhases = (
+				D4E109FD226604E3002E78FC /* Sources */,
+				D4E109FE226604E3002E78FC /* Frameworks */,
+				D4E109FF226604E3002E78FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NYCSchools;
+			productName = NYCSchools;
+			productReference = D4E10A01226604E3002E78FC /* NYCSchools.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D4E10A17226604E5002E78FC /* NYCSchoolsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4E10A2F226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchoolsTests" */;
+			buildPhases = (
+				D4E10A14226604E5002E78FC /* Sources */,
+				D4E10A15226604E5002E78FC /* Frameworks */,
+				D4E10A16226604E5002E78FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4E10A1A226604E5002E78FC /* PBXTargetDependency */,
+			);
+			name = NYCSchoolsTests;
+			productName = NYCSchoolsTests;
+			productReference = D4E10A18226604E5002E78FC /* NYCSchoolsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D4E10A22226604E5002E78FC /* NYCSchoolsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4E10A32226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchoolsUITests" */;
+			buildPhases = (
+				D4E10A1F226604E5002E78FC /* Sources */,
+				D4E10A20226604E5002E78FC /* Frameworks */,
+				D4E10A21226604E5002E78FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4E10A25226604E5002E78FC /* PBXTargetDependency */,
+			);
+			name = NYCSchoolsUITests;
+			productName = NYCSchoolsUITests;
+			productReference = D4E10A23226604E5002E78FC /* NYCSchoolsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D4E109F9226604E3002E78FC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1000;
+				LastUpgradeCheck = 1340;
+				ORGANIZATIONNAME = com.Abbacus;
+				TargetAttributes = {
+					D4E10A00226604E3002E78FC = {
+						CreatedOnToolsVersion = 10.0;
+					};
+					D4E10A17226604E5002E78FC = {
+						CreatedOnToolsVersion = 10.0;
+						LastSwiftMigration = 1340;
+						TestTargetID = D4E10A00226604E3002E78FC;
+					};
+					D4E10A22226604E5002E78FC = {
+						CreatedOnToolsVersion = 10.0;
+						LastSwiftMigration = 1340;
+						TestTargetID = D4E10A00226604E3002E78FC;
+					};
+				};
+			};
+			buildConfigurationList = D4E109FC226604E3002E78FC /* Build configuration list for PBXProject "NYCSchools" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D4E109F8226604E3002E78FC;
+			productRefGroup = D4E10A02226604E3002E78FC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D4E10A00226604E3002E78FC /* NYCSchools */,
+				D4E10A17226604E5002E78FC /* NYCSchoolsTests */,
+				D4E10A22226604E5002E78FC /* NYCSchoolsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D4E109FF226604E3002E78FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F48E81C289C8C51005A89C3 /* README.md in Resources */,
+				D4E10A5D22660CEB002E78FC /* NSListTvCell.xib in Resources */,
+				D4E10A12226604E5002E78FC /* LaunchScreen.storyboard in Resources */,
+				D4E10A0F226604E5002E78FC /* Assets.xcassets in Resources */,
+				D4E10A0A226604E3002E78FC /* Main.storyboard in Resources */,
+				0F48E81B289C8C51005A89C3 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A16226604E5002E78FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F45A7F842267AAD6001EEBE9 /* NYCSchoolsTestsJson.json in Resources */,
+				F45A7F862267AC04001EEBE9 /* NYCDetailsTestsJson.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A21226604E5002E78FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D4E109FD226604E3002E78FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F48E83A289C8C51005A89C3 /* NVActivityIndicatorAnimationPacman.swift in Sources */,
+				D4E10A52226607C4002E78FC /* CustomView.swift in Sources */,
+				0F48E83F289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOutRapid.swift in Sources */,
+				0F48E830289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotateChase.swift in Sources */,
+				0F48E81F289C8C51005A89C3 /* NVActivityIndicatorView.swift in Sources */,
+				0F48E821289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridPulse.swift in Sources */,
+				D4E10A50226607C4002E78FC /* Extension.swift in Sources */,
+				D4E10A5822660804002E78FC /* NSHighSchoolListVC.swift in Sources */,
+				D4E10A5C22660CEB002E78FC /* NSListTvCell.swift in Sources */,
+				0F48E81D289C8C51005A89C3 /* NVActivityIndicatorAnimationDelegate.swift in Sources */,
+				0F48E82E289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotatePulse.swift in Sources */,
+				0F48E82D289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRipple.swift in Sources */,
+				0F48E831289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulse.swift in Sources */,
+				0F48E83C289C8C51005A89C3 /* NVActivityIndicatorAnimationCubeTransition.swift in Sources */,
+				0F48E83D289C8C51005A89C3 /* NVActivityIndicatorAnimationBallSpinFadeLoader.swift in Sources */,
+				0F48E835289C8C51005A89C3 /* NVActivityIndicatorAnimationTriangleSkewSpin.swift in Sources */,
+				0F48E834289C8C51005A89C3 /* NVActivityIndicatorAnimationAudioEqualizer.swift in Sources */,
+				D4E10A05226604E3002E78FC /* AppDelegate.swift in Sources */,
+				0F48E837289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleMultiple.swift in Sources */,
+				D4E10A3622660779002E78FC /* Constant.swift in Sources */,
+				0F48E836289C8C51005A89C3 /* NVActivityIndicatorAnimationBallGridBeat.swift in Sources */,
+				0F48E82B289C8C51005A89C3 /* NVActivityIndicatorAnimationBallBeat.swift in Sources */,
+				0F48E833289C8C51005A89C3 /* NVActivityIndicatorAnimationCircleStrokeSpin.swift in Sources */,
+				D4E10A422266078F002E78FC /* NSListModel.swift in Sources */,
+				0F48E81E289C8C51005A89C3 /* NVActivityIndicatorShape.swift in Sources */,
+				0F48E838289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScale.swift in Sources */,
+				0F48E7E9289C705C005A89C3 /* AppManager.swift in Sources */,
+				0F48E822289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotate.swift in Sources */,
+				0F48E826289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScalePulseOut.swift in Sources */,
+				0F48E832289C8C51005A89C3 /* NVActivityIndicatorAnimationBlank.swift in Sources */,
+				0F48E829289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScale.swift in Sources */,
+				0F48E7EF289C715A005A89C3 /* NSSchoolListViewModel.swift in Sources */,
+				0F48E825289C8C51005A89C3 /* NVActivityIndicatorAnimationBallDoubleBounce.swift in Sources */,
+				0F48E823289C8C51005A89C3 /* NVActivityIndicatorAnimationBallClipRotateMultiple.swift in Sources */,
+				0F48E840289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseRise.swift in Sources */,
+				D4E10A3D22660782002E78FC /* NSBaseAPIManager.swift in Sources */,
+				0F48E83E289C8C51005A89C3 /* NVActivityIndicatorAnimationLineScaleParty.swift in Sources */,
+				0F48E828289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZagDeflect.swift in Sources */,
+				0F48E82F289C8C51005A89C3 /* NVActivityIndicatorAnimationSquareSpin.swift in Sources */,
+				0F48E841289C8C51005A89C3 /* NVActivityIndicatorAnimationOrbit.swift in Sources */,
+				0F48E82C289C8C51005A89C3 /* NVActivityIndicatorAnimationSemiCircleSpin.swift in Sources */,
+				0F48E824289C8C51005A89C3 /* NVActivityIndicatorAnimationBallTrianglePath.swift in Sources */,
+				D4E10A62226624A5002E78FC /* NSSchoolDetailsVC.swift in Sources */,
+				0F48E7EA289C705C005A89C3 /* Reachability.swift in Sources */,
+				0F48E820289C8C51005A89C3 /* NVActivityIndicatorAnimationBallRotate.swift in Sources */,
+				D4E10A64226625B7002E78FC /* NSSchoolDetailsModel.swift in Sources */,
+				0F48E83B289C8C51005A89C3 /* NVActivityIndicatorAnimationBallPulseSync.swift in Sources */,
+				0F48E82A289C8C51005A89C3 /* NVActivityIndicatorAnimationBallZigZag.swift in Sources */,
+				0F48E839289C8C51005A89C3 /* NVActivityIndicatorAnimationBallScaleRippleMultiple.swift in Sources */,
+				0F48E7E3289C6EEE005A89C3 /* NSSchoolApiManager.swift in Sources */,
+				D4E10A55226607C4002E78FC /* LPProgressView.swift in Sources */,
+				0F48E827289C8C51005A89C3 /* NVActivityIndicatorAnimationLineSpinFadeLoader.swift in Sources */,
+				0F48E7EE289C715A005A89C3 /* NSSchoolDetailViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A14226604E5002E78FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F45A7F882267AE57001EEBE9 /* NSAppDelegateTests.swift in Sources */,
+				F4281A2E22679EAB008424AD /* NSListTvCellTests.swift in Sources */,
+				F4281A3022679F66008424AD /* NSSchoolDetailsTests.swift in Sources */,
+				F4281A2C22679C73008424AD /* NSHighSchoolListTests.swift in Sources */,
+				D4E10A1D226604E5002E78FC /* NYCSchoolsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4E10A1F226604E5002E78FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4E10A28226604E5002E78FC /* NYCSchoolsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D4E10A1A226604E5002E78FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4E10A00226604E3002E78FC /* NYCSchools */;
+			targetProxy = D4E10A19226604E5002E78FC /* PBXContainerItemProxy */;
+		};
+		D4E10A25226604E5002E78FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4E10A00226604E3002E78FC /* NYCSchools */;
+			targetProxy = D4E10A24226604E5002E78FC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D4E10A08226604E3002E78FC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4E10A09226604E3002E78FC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D4E10A10226604E5002E78FC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4E10A11226604E5002E78FC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D4E10A2A226604E5002E78FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D4E10A2B226604E5002E78FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D4E10A2D226604E5002E78FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Y6X3WU7FLQ;
+				INFOPLIST_FILE = NYCSchools/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.codechallenge.nycschools;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D4E10A2E226604E5002E78FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Y6X3WU7FLQ;
+				INFOPLIST_FILE = NYCSchools/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.codechallenge.nycschools;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D4E10A30226604E5002E78FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NYCSchoolsTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Abbacus.NYCSchoolsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NYCSchools.app/NYCSchools";
+			};
+			name = Debug;
+		};
+		D4E10A31226604E5002E78FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NYCSchoolsTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Abbacus.NYCSchoolsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NYCSchools.app/NYCSchools";
+			};
+			name = Release;
+		};
+		D4E10A33226604E5002E78FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NYCSchoolsUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Abbacus.NYCSchoolsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NYCSchools;
+			};
+			name = Debug;
+		};
+		D4E10A34226604E5002E78FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NYCSchoolsUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Abbacus.NYCSchoolsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NYCSchools;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D4E109FC226604E3002E78FC /* Build configuration list for PBXProject "NYCSchools" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4E10A2A226604E5002E78FC /* Debug */,
+				D4E10A2B226604E5002E78FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4E10A2C226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchools" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4E10A2D226604E5002E78FC /* Debug */,
+				D4E10A2E226604E5002E78FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4E10A2F226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchoolsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4E10A30226604E5002E78FC /* Debug */,
+				D4E10A31226604E5002E78FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4E10A32226604E5002E78FC /* Build configuration list for PBXNativeTarget "NYCSchoolsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4E10A33226604E5002E78FC /* Debug */,
+				D4E10A34226604E5002E78FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D4E109F9226604E3002E78FC /* Project object */;
+}
